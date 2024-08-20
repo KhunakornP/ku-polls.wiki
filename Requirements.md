@@ -1,9 +1,9 @@
-## KU-Polls project requirements
+# KU-Polls project requirements
 
-# Functional requirements
+## Functional requirements
 
 TBA
 
-# Nonfunctional requirements
+## Nonfunctional requirements
 
 TBA
