@@ -11,7 +11,7 @@ The polls or surveys provide input for making decisions,
 planning events, learning others' preferences, and feedback
 such an evaluation form for an event.
 
-The most common poll or survey questions are multiple choice, 
+The most common type of poll or survey questions are multiple choice questions, 
 where the respondent selects a choice from a list of choices.
 Other common formats are ratings such as 1 to 5, and short answer items.
 
@@ -41,9 +41,9 @@ on domain or individual identity.
 
 | Stakeholder | Goal or Needs                                     |
 |:------------|:--------------------------------------------------|
-| Event Organizer | Easy way to get custom user feedback on an event.    |
+| Event Organizer | Has an easy way to get custom user feedback on an event.    |
 | Student Groups  | Query members' preferences or opinions, see ongoing results.  |
-| Poll Respondent | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
+| Poll Respondent | Find and respond to a poll quickly, have their identity protected, see a summary of how others have responded. |
 | Event Participant | See how everyone responds to a poll about the event. |
 
 
@@ -51,10 +51,10 @@ on domain or individual identity.
 
 For the KU community
 who want to conduct surveys and polls within the community,
-and who may wish to specify start/end dates for a survey or poll,
+and for those who may wish to specify start/end dates for a survey or poll,
 our product is an easy to use web application that 
-provides ability to submit a choice on poll items,
-and view or modify one's choice any time during a polling period.
+provides the ability to submit a choice on poll items,
+and to view or modify one's choice any time during a polling period.
 
 Our product provides a simple web interface for creating polls,
 responding to polls, and allows everyone to see the results 
