@@ -2,8 +2,10 @@
 
 ## Functional requirements
 
-TBA
-
+1) Users should be able to respond to polls created by admins or authorized users
+2) Polls can be created and the web can display results of ongoing and concluded polls
+3) Users can login to the web in order to vote in polls
+ 
 ## Nonfunctional requirements
 
 - Written in Python
