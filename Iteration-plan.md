@@ -1,5 +1,5 @@
 # Iteration plan
-This page contains links to all iteration plans during the development of ku-polls
+This page contains links to all iteration plans created during the development of ku-polls
 
 [[Iteration 1 plan]] 
 
