@@ -18,7 +18,7 @@ Project documents include:
 - [[Project Plan]]
 - [[Requirements]]
 - [[Vision and Scope]] statement
-- Iteration Plan for each iteration
+- [[Iteration Plan]] for each iteration
 - Summary of Retrospectives
 - Software design documents
 
