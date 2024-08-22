@@ -1,10 +1,10 @@
 # Iteration plan
 This page contains links to all iteration plans during the development of ku-polls
 
-[[week 1]] 
+[[Iteration 1 plan]] 
 
-[[week 2]]
+[[Iteration 2 plan]]
 
-[[week 3]] 
+[[Iteration 3 plan]] 
 
-[[week 4]]
+[[Iteration 4 plan]]
