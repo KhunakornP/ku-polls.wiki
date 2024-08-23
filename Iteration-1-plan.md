@@ -10,7 +10,7 @@ The polls have a publication date ("start date") and has an end date. Polls can 
 
 ## Features
 1. Display a list of poll questions with multiple choices.
-2. Visitors can select a poll question and select (“vote”) for a choice. His vote is added to the total for that choice.
+2. Visitors can select a poll question and then select (“vote”) a choice. Their vote is then added to the total for that choice.
 3. Visitors can see total votes for each choice in a poll
 4. Each poll has a publication date (start date) & is visible only on or after this date.
 5. Poll questions and choices can be added or changed using the admin interface.
