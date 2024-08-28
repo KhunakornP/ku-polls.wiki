@@ -1,11 +1,11 @@
 # Iteration 2 plans
 
 ## Goals
-For the second iteration of ku-polls, the goal of the iteration aims to improve page navigation as well as add an end\
+For the second iteration of ku-polls, the goal of the iteration aims to improve page navigation as well as adding an end\
 date feature to polls, where when a poll reaches it's end date the poll can no longer be voted on but results can still be viewed.\
 Poll votes will now be restricted to one vote per user. Security will also be improved by externalizing configuration data.
 ## Milestones
-1. Pages have working buttons such as a "previous page" button to help navigate the page.
+1. Pages have working buttons such as a "previous page" button to help navigate pages.
 2. Poll questions now have an end date which prevents polls from receiving votes (but results can still be viewed).
 3. Main index page is more readable and better organized.
 
