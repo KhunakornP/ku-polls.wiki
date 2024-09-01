@@ -20,7 +20,7 @@ Project documents include:
 - [[Vision and Scope]] statement
 - [[Iteration Plan]] for each iteration
 - Summary of Retrospectives
-- Software [design documents](../../wiki/Design%20documents)
+- Software [design documents](../wiki/Design%20documents)
 
 Other important documents will be added in a later stage.
 
