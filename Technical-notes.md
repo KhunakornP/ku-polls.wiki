@@ -9,5 +9,5 @@ which has a user attribute. However when running the Authentication test I found
     logger.info(f"Login: {request.user} from IP: {client_ip}")
 AttributeError: 'HttpRequest' object has no attribute 'user'
 ```
-After some research it would seem that client.login() is handled by the django test client which does not interact with middleware\
+After some research it would seem that client.login() is handled by the django test client which does not interact with middleware 
 including the authentication middleware unlike during regular deployment therefore the user parameter must be used instead.
