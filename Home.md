@@ -1,7 +1,7 @@
 # KU Polls Home page
 
 Author:  Khunakorn Pattayakorn
-Revised: 3 Sep 2024
+Revised: 13 Sep 2024
 
 ## Welcome to the KU-Polls wiki
 
