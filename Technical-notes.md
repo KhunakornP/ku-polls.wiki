@@ -1,7 +1,7 @@
 ## Some notes I have gathered during the development of ku-polls
 
 
-The user_logged_in signal in django in addition to the request parameter also supplies a user parameter\
+The user_logged_in signal in django in addition to the request parameter also supplies a user parameter 
 
 At first I didnt understand why this was necessary after all the request parameter is a HttpRequest object\
 which has a user attribute. However when running the Authentication test I found a peculiar error.
@@ -10,4 +10,4 @@ which has a user attribute. However when running the Authentication test I found
 AttributeError: 'HttpRequest' object has no attribute 'user'
 ```
 After some research it would seem that client.login() is handled by the django test client which does not interact with middleware\
-including the authentication middle ware unlike during regular deployment therefore the user parameter must be used instead.
+including the authentication middleware unlike during regular deployment therefore the user parameter must be used instead.
