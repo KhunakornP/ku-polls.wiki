@@ -1,7 +1,6 @@
 # KU Polls Project Plan 
 
 Author:  Khunakorn Pattayakorn
-Revised: 20 Aug 2024
 
 ## Statement of Work
 
